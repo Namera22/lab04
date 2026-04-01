@@ -1,0 +1,90 @@
+/*
+
+filename: lab04.css
+
+author: Namera Nayat
+
+created: 31/03/2026
+
+last modified: 01/04/2026
+
+description: lab04.html
+*/
+body {
+    background-color: #fff;
+    color: #2f4f4f;
+}
+
+nav:hover {
+    background-color: #add8e6;
+    border: 4px solid #00008b
+}
+
+aside:hover {
+    display: none;
+}
+
+* {
+    font-family: "calibri", sans-serif;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 0.2em 0.6em;
+    border: 4px solid #ccc;
+    color: #2f4f4f;
+}
+
+h1 {
+    color: purple;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+h2 {
+    color: rgb(0, 128, 128);
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+aside,
+h1,
+h2,
+h3 {
+    font-family: "Arial", sans-serif;
+}
+
+aside,
+footer {
+    font-style: italic;
+}
+
+table {
+    border: 1px solid black;
+}
+
+th,
+td {
+    border: 1px solid black;
+}
+
+#images {
+    text-align: center;
+}
+
+#heading-types {
+    color: red;
+}
+
+.special {
+    color: darkorange;
+    font-weight: bold;
+}
+
+.month1, .month2 {
+    text-align: right;
+}
+
+ol ul {
+    list-style-type: square;
+}
